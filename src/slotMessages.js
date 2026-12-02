@@ -1,5 +1,5 @@
 // Assignment #06 - user-facing texts for every reason code.
-// The same texts are used in the Appsmith (low-code) version, so both apps show identical feedback.
+// The texts match the Appsmith (low-code) version, except DURATION_TOO_LONG, which was reworded in Issue #1.
 
 export const SLOT_MESSAGES = {
   OK: 'Available: the room is free for this time slot.',
@@ -8,7 +8,7 @@ export const SLOT_MESSAGES = {
   INVALID_START_TIME: 'Enter a valid start time (HH:MM).',
   INVALID_DURATION: 'Enter the duration as a whole number of minutes.',
   DURATION_TOO_SHORT: 'Duration must be greater than 0 minutes.',
-  DURATION_TOO_LONG: 'Duration can be at most 120 minutes.',
+  DURATION_TOO_LONG: 'Booking is too long: the maximum is 120 minutes. Shorten it to 120 minutes or less.',
   IN_THE_PAST: 'This start time is not in the future. Choose a later start time.',
   INVALID_BOOKING_DATA: 'Unavailable: booking data is invalid, so availability cannot be confirmed.',
 };
